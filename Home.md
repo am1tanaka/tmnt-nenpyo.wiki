@@ -18,5 +18,5 @@
 ### クライアント
 - PhantomJS
 - Jasmine
-- Selenium
+- Selenium( https://ics.media/entry/5759 )
 
